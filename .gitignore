@@ -1,3 +1,9 @@
 build/
 # Compiled binaries
 hello
+
+# VS Code build output
+main
+
+# Generated VS Code files
+.vscode/
