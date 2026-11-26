@@ -1,9 +1,16 @@
+# CMake build directories
 build/
+cmake-build-*/
+
 # Compiled binaries
 hello
-
-# VS Code build output
 main
 
-# Generated VS Code files
+# VS Code
 .vscode/
+
+# JetBrains CLion
+.idea/
+
+# macOS
+.DS_Store
